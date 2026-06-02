@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChuhanDemittre — Сладкие шедевры ручной работы</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Confetti Container -->
+  <div class="confetti-container" id="confettiContainer"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="ChuhanDemittre Logo" class="logo-img">
+        <span class="logo-text">ChuhanDemittre</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">О нас</a></li>
+          <li><a href="#services" class="nav-link">Услуги</a></li>
+          <li><a href="#portfolio" class="nav-link">Портфолио</a></li>
+          <li><a href="#reviews" class="nav-link">Отзывы</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">ChuhanDemittre</h1>
+        <p class="hero-subtitle">Сладкие шедевры ручной работы</p>
+        <p class="hero-description">Создаем торты и десерты, которые становятся изюминкой вашего праздника. Каждое изделие — это произведение кондитерского искусства, созданное с душой и вниманием к деталям.</p>
+        <a href="#contacts" class="btn btn-gold hero-btn">Заказать торт</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-wrapper scroll-reveal">
+            <div class="about-image-frame">
+              <img src="images/about.jpg" alt="Процесс создания тортов в ChuhanDemittre" class="about-image">
+            </div>
+            <div class="about-image-decor"></div>
+          </div>
+          <div class="about-content scroll-reveal">
+            <span class="section-label">НАША ИСТОРИЯ</span>
+            <h2 class="section-title">О нас</h2>
+            <div class="about-text">
+              <p><strong>ChuhanDemittre</strong> — это кондитерская, основанная двумя единомышленниками — <strong>Demittre</strong> и <strong>Savelcshe</strong>. Их путь в мире сладкого искусства начался с маленькой домашней кухни, где они экспериментировали с рецептами, создавая уникальные десерты для близких.</p>
+              <p>Со временем страсть к кондитерскому делу переросла в профессиональное призвание. Demittre принес в дело безупречное чувство вкуса и эстетики, а Savelcshe — техническое мастерство и креативный подход к оформлению. Вместе они создали бренд, где каждый торт — это не просто десерт, а настоящий шедевр.</p>
+              <p>Мы верим, что настоящая кондитерская магия рождается из сочетания натуральных ингредиентов, традиционных рецептов и современных техник. Никаких консервантов и искусственных добавок — только свежие продукты, любовь и внимание к каждой детали.</p>
+            </div>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">созданных тортов</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">8</span>
+                <span class="stat-label">лет опыта</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">довольных клиентов</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-label">ЧТО МЫ ПРЕДЛАГАЕМ</span>
+          <h2 class="section-title">Наши услуги</h2>
+          <p class="section-desc">Мы создаем сладкие шедевры для любого события — от семейного чаепития до грандиозного банкета</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card scroll-reveal">
+            <div class="service-image-wrapper">
+              <img src="images/service-cakes.jpg" alt="Торты на заказ" class="service-image">
+            </div>
+            <h3 class="service-title">Торты на заказ</h3>
+            <p class="service-desc">Авторские торты любой сложности для свадеб, дней рождения, корпоративов и других мероприятий. От классических до эксклюзивных дизайнов.</p>
+          </div>
+          <div class="service-card scroll-reveal">
+            <div class="service-image-wrapper">
+              <img src="images/service-pastries.jpg" alt="Пирожные и макаруны" class="service-image">
+            </div>
+            <h3 class="service-title">Пирожные и макаруны</h3>
+            <p class="service-desc">Нежные французские макаруны, эклеры, пирожные и другие мини-десерты. Идеальны для подарочных наборов и кофейных пауз.</p>
+          </div>
+          <div class="service-card scroll-reveal">
+            <div class="service-image-wrapper">
+              <img src="images/service-cupcakes.jpg" alt="Капкейки" class="service-image">
+            </div>
+            <h3 class="service-title">Капкейки</h3>
+            <p class="service-desc">Красивые и вкусные капкейки с разнообразным оформлением. Отличный выбор для детских праздников, фуршетов и корпоративных мероприятий.</p>
+          </div>
+          <div class="service-card scroll-reveal">
+            <div class="service-image-wrapper">
+              <img src="images/service-candybar.jpg" alt="Кэнди-бар" class="service-image">
+            </div>
+            <h3 class="service-title">Кэнди-бар / сладкий стол</h3>
+            <p class="service-desc">Полное оформление сладкого стола для вашего события. Включает разнообразные десерты, декор и индивидуальную концепцию оформления.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-label">ГАЛЕРЕЯ</span>
+          <h2 class="section-title">Наши работы</h2>
+          <p class="section-desc">Каждый десерт — это уникальное творение, созданное специально для вас</p>
+        </div>
+        <div class="slider-container scroll-reveal">
+          <div class="slider" id="portfolioSlider">
+            <div class="slider-track" id="sliderTrack">
+              <div class="slide">
+                <div class="slide-image-wrapper">
+                  <img src="images/portfolio-1.jpg" alt="Торт на заказ" class="slide-image">
+                </div>
+                <div class="slide-caption">
+                  <h3 class="slide-title">Торт на заказ</h3>
+                  <p class="slide-desc">Трехъярусный свадебный торт с золотой карамелью и живыми цветами</p>
+                </div>
+              </div>
+              <div class="slide">
+                <div class="slide-image-wrapper">
+                  <img src="images/portfolio-2.jpg" alt="Пирожные и макаруны" class="slide-image">
+                </div>
+                <div class="slide-caption">
+                  <h3 class="slide-title">Пирожные и макаруны</h3>
+                  <p class="slide-desc">Ассорти французских макарунов и эклеров в подарочной упаковке</p>
+                </div>
+              </div>
+              <div class="slide">
+                <div class="slide-image-wrapper">
+                  <img src="images/portfolio-3.jpg" alt="Капкейки" class="slide-image">
+                </div>
+                <div class="slide-caption">
+                  <h3 class="slide-title">Капкейки</h3>
+                  <p class="slide-desc">Капкейки с золотым декором для корпоративного мероприятия</p>
+                </div>
+              </div>
+              <div class="slide">
+                <div class="slide-image-wrapper">
+                  <img src="images/portfolio-4.jpg" alt="Кэнди-бар" class="slide-image">
+                </div>
+                <div class="slide-caption">
+                  <h3 class="slide-title">Кэнди-бар</h3>
+                  <p class="slide-desc">Полноценный сладкий стол с макарун, кейк-попсов и цветочным декором</p>
+                </div>
+              </div>
+            </div>
+            <button class="slider-arrow slider-prev" id="sliderPrev" aria-label="Предыдущий слайд">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-arrow slider-next" id="sliderNext" aria-label="Следующий слайд">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-label">МНЕНИЯ КЛИЕНТОВ</span>
+          <h2 class="section-title">Отзывы</h2>
+          <p class="section-desc">Мы гордимся каждым довольным клиентом и его сладким опытом</p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card scroll-reveal">
+            <div class="review-header">
+              <div class="review-avatar" style="background: linear-gradient(135deg, #C9A227, #E8D5A3);">АК</div>
+              <div class="review-meta">
+                <h4 class="review-name">Анна Ковалева</h4>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="review-text">Заказывали свадебный торт в ChuhanDemittre — результат превзошел все ожидания! Торт был не только невероятно красивым, но и безумно вкусным. Все гости были в восторге.</p>
+          </div>
+          <div class="review-card scroll-reveal">
+            <div class="review-header">
+              <div class="review-avatar" style="background: linear-gradient(135deg, #4E342E, #8D6E63);">МП</div>
+              <div class="review-meta">
+                <h4 class="review-name">Максим Петров</h4>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="review-text">Регулярно заказываю макаруны и пирожные для наших корпоративных мероприятий. Качество всегда на высоте, доставка вовремя, а вкус просто невероятный!</p>
+          </div>
+          <div class="review-card scroll-reveal">
+            <div class="review-header">
+              <div class="review-avatar" style="background: linear-gradient(135deg, #8E24AA, #CE93D8);">ЕС</div>
+              <div class="review-meta">
+                <h4 class="review-name">Елена Смирнова</h4>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+              </div>
+            </div>
+            <p class="review-text">Заказала кэнди-бар на день рождения дочери. Получился настоящий сказочный стол! Декор, разнообразие сладостей, подача — все было идеально.</p>
+          </div>
+          <div class="review-card scroll-reveal">
+            <div class="review-header">
+              <div class="review-avatar" style="background: linear-gradient(135deg, #1565C0, #90CAF9);">ДВ</div>
+              <div class="review-meta">
+                <h4 class="review-name">Дмитрий Волков</h4>
+                <div class="review-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p class="review-text">Подарил жене торт на годовщину свадьбы от ChuhanDemittre. Она плакала от радости! Такой красоты и вкуса я не встречал нигде.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-label">СВЯЖИТЕСЬ С НАМИ</span>
+          <h2 class="section-title">Контакты</h2>
+          <p class="section-desc">Готовы создать для вас нечто особенное? Заполните форму или свяжитесь с нами напрямую</p>
+        </div>
+        <div class="contacts-grid">
+          <div class="contacts-info scroll-reveal">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Телефон</span>
+                <a href="tel:+79614635008" class="contact-link">+7 (961) 463-50-08</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email</span>
+                <a href="mailto:demsavhohlik777@abort.me" class="contact-link">demsavhohlik777@abort.me</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Адрес</span>
+                <span class="contact-text">г. Ставрополь, ул. Чехова, 120, 2 подъезд</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Режим работы</span>
+                <span class="contact-text">Пн–Сб: 9:00 – 20:00<br>Вс: 10:00 – 18:00</span>
+              </div>
+            </div>
+            <div class="social-section">
+              <span class="social-label">МЫ В СОЦСЕТЯХ:</span>
+              <div class="social-icons">
+                <a href="#" class="social-link" aria-label="Instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="VKontakte">
+                  <i class="fab fa-vk"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Telegram">
+                  <i class="fab fa-telegram-plane"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="contacts-form-wrapper scroll-reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName" class="form-label">Имя *</label>
+                  <input type="text" id="firstName" name="firstName" class="form-input" required placeholder="Ваше имя">
+                  <span class="form-error" id="firstNameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="lastName" class="form-label">Фамилия *</label>
+                  <input type="text" id="lastName" name="lastName" class="form-input" required placeholder="Ваша фамилия">
+                  <span class="form-error" id="lastNameError"></span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone" class="form-label">Телефон *</label>
+                  <input type="tel" id="phone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__" maxlength="19">
+                  <span class="form-error" id="phoneError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Email *</label>
+                  <input type="email" id="email" name="email" class="form-input" required placeholder="example@mail.ru">
+                  <span class="form-error" id="emailError"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="service" class="form-label">Тип услуги *</label>
+                <select id="service" name="service" class="form-select" required>
+                  <option value="" disabled selected>Выберите тип услуги</option>
+                  <option value="cakes">Торты на заказ</option>
+                  <option value="pastries">Пирожные и макаруны</option>
+                  <option value="cupcakes">Капкейки</option>
+                  <option value="candybar">Кэнди-бар / сладкий стол</option>
+                </select>
+                <span class="form-error" id="serviceError"></span>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Сообщение *</label>
+                <textarea id="message" name="message" class="form-textarea" required rows="4" placeholder="Опишите ваши пожелания: количество гостей, предпочтения по вкусу, дизайн, дата мероприятия..."></textarea>
+                <span class="form-error" id="messageError"></span>
+              </div>
+              <button type="submit" class="btn btn-gold btn-submit">
+                <span>Отправить</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <img src="images/logo.png" alt="ChuhanDemittre" class="footer-logo-img">
+            <span class="footer-logo-text">ChuhanDemittre</span>
+          </a>
+          <p class="footer-slogan">Сладкие шедевры ручной работы</p>
+        </div>
+        <nav class="footer-nav">
+          <ul class="footer-nav-list">
+            <li><a href="#about" class="footer-nav-link">О нас</a></li>
+            <li><a href="#services" class="footer-nav-link">Услуги</a></li>
+            <li><a href="#portfolio" class="footer-nav-link">Портфолио</a></li>
+            <li><a href="#reviews" class="footer-nav-link">Отзывы</a></li>
+            <li><a href="#contacts" class="footer-nav-link">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ChuhanDemittre. Все права защищены.</p>
+        <p class="footer-creators">Создано с ❤️ Demittre & Savelcshe</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
